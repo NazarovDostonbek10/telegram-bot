@@ -1,0 +1,20 @@
+{
+  "users": {},
+  "categories": [],
+  "products": [
+    {
+      "id": "P001",
+      "name": "Test mahsulot 1",
+      "price": 50000,
+      "description": "Bu test mahsulot"
+    },
+    {
+      "id": "P002",
+      "name": "Test mahsulot 2",
+      "price": 75000,
+      "description": "Yana bir test mahsulot"
+    }
+  ],
+  "orders": [],
+  "carts": {}
+}

@@ -1,0 +1,8 @@
+aiogram==3.4.1
+matplotlib==3.8.0
+seaborn==0.13.0
+pandas==2.1.0
+reportlab==4.0.0
+qrcode==7.4.2
+Pillow==10.0.0
+python-dotenv==1.0.0
